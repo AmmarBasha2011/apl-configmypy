@@ -1,0 +1,20 @@
+{
+  "name": "configmypy",
+  "package": "configmypy",
+  "version": "1.0.0",
+  "title": "مكتبة configmypy للغة APL",
+  "description": "مكتبة configmypy للغة APL. كلمات عربية للغة APL تلف حزمة configmypy.",
+  "entry": "configmypy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "configmypy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "configmypy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-configmypy"
+}
